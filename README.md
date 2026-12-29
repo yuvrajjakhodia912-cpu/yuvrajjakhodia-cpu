@@ -1,25 +1,34 @@
 # Hi, I'm Yuvraj Jakhodia
 
-I'm an Electronics & Communication Engineering undergraduate interested in embedded systems, digital electronics, and semiconductor technology.
+B.Tech Electronics and Communication Engineering student at Indus University, Ahmedabad.
 
-### Currently learning
+I'm interested in **Embedded Systems, Digital Design and VLSI**. I enjoy learning how electronic hardware and programming work together.
 
-* C / C++
-* Digital Electronics
-* Arduino
-* Git & GitHub
-
-### Areas of interest
-
-* Embedded Systems
-* Microcontrollers
-* Digital Hardware
-* VLSI & Semiconductor Technology
+### Technical Skills
+- **Programming:** C, basic Python
+- **Digital Design:** Digital Electronics, Verilog HDL
+- **Electronics:** Analog Electronics Fundamentals, Network Analysis
+- **Tools:** Arduino IDE, Icarus Verilog, GTKWave, Yosys, Git and GitHub
 
 ### Projects
 
-I'm building hands-on electronics and programming projects to strengthen my practical skills. I document my projects, experiments, and what I learn along the way.
+**1. AquaGuard-RTL – Fault-Aware Smart Irrigation Controller**
 
-### Career interests
+A Verilog HDL project using a finite state machine to control irrigation and handle sensor, current and flow-related faults.
 
-Embedded Systems • VLSI • Semiconductor Engineering
+[View Project](https://github.com/yuvrajjakhodia912-cpu/AquaGuard-RTL)
+
+**2. C Programming for ECE**
+
+A collection of C programming exercises covering fundamentals, arrays, strings, functions and pointers.
+
+[View Repository](https://github.com/yuvrajjakhodia912-cpu/c-programming-for-ece)
+
+### Currently Learning
+- Embedded C and Arduino
+- Microcontrollers and hardware interfacing
+- Verilog HDL and digital system design
+
+### Connect
+- [LinkedIn](https://www.linkedin.com/in/yuvraj-jakhodia-3863a13a2/)
+- [GitHub](https://github.com/yuvrajjakhodia912-cpu)
