@@ -5,7 +5,7 @@ B.Tech Electronics and Communication Engineering student at Indus University, Ah
 I'm interested in **Embedded Systems, Digital Design and VLSI**. I enjoy learning how electronic hardware and programming work together.
 
 ### Technical Skills
-- **Programming:** C, basic Python
+- **Programming:** C,Python
 - **Digital Design:** Digital Electronics, Verilog HDL
 - **Electronics:** Analog Electronics Fundamentals, Network Analysis
 - **Tools:** Arduino IDE, Icarus Verilog, GTKWave, Yosys, Git and GitHub
